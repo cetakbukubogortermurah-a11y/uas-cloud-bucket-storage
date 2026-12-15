@@ -1,0 +1,8 @@
+{
+  "name": "Academic Cloud Bucket Storage",
+  "description": "Simulasi Cloud Bucket Storage berbasis Supabase Storage untuk mengelola dokumen akademik institusi pendidikan dengan akses publik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
